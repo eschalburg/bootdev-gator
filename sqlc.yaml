@@ -1,0 +1,10 @@
+version: "2"
+sql:
+  - schema: "sql/schema"
+    queries: "sql/queries"
+    engine: "postgresql"
+    gen:
+      go:
+        json_tags_case_style: "snake"
+        emit_json_tags: true
+        out: "internal/database"
